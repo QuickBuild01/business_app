@@ -1,0 +1,47 @@
+{
+ "app": "business_app",
+ "creation": "2026-12-28 01:09:10.508437",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "briefcase-business",
+   "link_to": "Business App",
+   "link_type": "Sidebar",
+   "title": "Business App"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "chart-area",
+   "link_to": "Business Reports",
+   "link_type": "Sidebar",
+   "title": "Business Reports"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "database",
+   "link_to": "Business Masters",
+   "link_type": "Sidebar",
+   "title": "Business Masters"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "settings",
+   "link_to": "Business Settings",
+   "link_type": "Sidebar",
+   "title": "Business Settings"
+  }
+ ],
+ "modified": "2026-12-28 01:09:10.508437",
+ "modified_by": "Administrator",
+ "name": "business_app",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

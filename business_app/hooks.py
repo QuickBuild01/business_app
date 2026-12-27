@@ -11,15 +11,14 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "business_app",
-# 		"logo": "/assets/business_app/logo.png",
-# 		"title": "Business App",
-# 		"route": "/business_app",
-# 		"has_permission": "business_app.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "business_app",
+		"logo": "/assets/business_app/images/app-logo.svg",
+		"title": "Business App",
+		"route": "/desk/business-app",
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
