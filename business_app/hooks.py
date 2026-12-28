@@ -166,6 +166,8 @@ add_to_apps_screen = [
 # 	}
 # }
 
+after_migrate = ["business_app.setup.install.setup_master_data"]
+
 # Scheduled Tasks
 # ---------------
 
