@@ -1,0 +1,59 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-29 02:29:07.799408",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "id_type",
+  "id_number",
+  "column_break_bpgid",
+  "is_primary"
+ ],
+ "fields": [
+  {
+   "fieldname": "id_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ID Type",
+   "link_filters": "[[\"Business Government ID Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Government ID Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "id_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "ID Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bpgid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_primary",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Primary"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-29 02:29:07.799408",
+ "modified_by": "Administrator",
+ "module": "Business App",
+ "name": "Business Party Government ID",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

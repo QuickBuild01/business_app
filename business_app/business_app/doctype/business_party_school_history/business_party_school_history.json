@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-29 01:55:52.423860",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "school_name",
+  "from_year",
+  "column_break_bpsh",
+  "to_year",
+  "is_primary"
+ ],
+ "fields": [
+  {
+   "fieldname": "school_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "School Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "from_year",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "From Year"
+  },
+  {
+   "fieldname": "column_break_bpsh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_year",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "To Year"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_primary",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Primary"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-29 02:16:47.051303",
+ "modified_by": "Administrator",
+ "module": "Business App",
+ "name": "Business Party School History",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

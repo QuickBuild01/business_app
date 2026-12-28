@@ -1,0 +1,711 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-12-29 00:41:39.779663",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "party_name",
+  "party_type",
+  "column_break_identity",
+  "salutation",
+  "gender",
+  "section_break_personal",
+  "image",
+  "date_of_birth",
+  "nationality",
+  "marital_status",
+  "column_break_personal",
+  "blood_group",
+  "emergency_contact_name",
+  "emergency_contact_number",
+  "section_break_government_ids",
+  "government_ids",
+  "section_break_contact",
+  "contacts",
+  "section_break_address",
+  "addresses",
+  "section_break_status",
+  "status",
+  "column_break_status_kyc",
+  "kyc_status",
+  "customer_details_tab",
+  "customer_group",
+  "customer_category",
+  "customer_type",
+  "industry",
+  "customer_website",
+  "column_break_customer",
+  "credit_limit",
+  "customer_pan",
+  "credit_days",
+  "customer_payment_mode",
+  "section_break_customer_gst",
+  "customer_gst_registrations",
+  "section_break_customer_bank",
+  "customer_bank_accounts",
+  "vendor_details_tab",
+  "vendor_group",
+  "vendor_category",
+  "supplier_type",
+  "column_break_vendor",
+  "vendor_website",
+  "vendor_pan",
+  "section_break_vendor_gst",
+  "vendor_gst_registrations",
+  "section_break_vendor_bank",
+  "vendor_bank_accounts",
+  "employee_details_tab",
+  "department",
+  "designation",
+  "employment_type",
+  "reporting_manager",
+  "employee_code",
+  "highest_qualification",
+  "work_location",
+  "column_break_employee",
+  "date_of_joining",
+  "employee_pan",
+  "ctc",
+  "uan_number",
+  "pf_number",
+  "esi_number",
+  "shift_timing",
+  "section_break_employee_bank",
+  "employee_bank_accounts",
+  "student_details_tab",
+  "admission_number",
+  "academic_year",
+  "class_grade",
+  "class_section",
+  "roll_number",
+  "column_break_student",
+  "date_of_admission",
+  "transport_required",
+  "hostel_required",
+  "has_fee_concession",
+  "concession_percentage",
+  "medical_conditions",
+  "section_break_student_guardians",
+  "guardians",
+  "section_break_student_school_history",
+  "school_history",
+  "parent_details_tab",
+  "occupation",
+  "annual_income",
+  "qualification",
+  "column_break_parent_main",
+  "workplace",
+  "alternate_contact_number",
+  "communication_preference",
+  "section_break_parent_students",
+  "linked_students",
+  "documents_tab",
+  "documents"
+ ],
+ "fields": [
+  {
+   "default": "BP-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "BP-.YYYY.-"
+  },
+  {
+   "bold": 1,
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Party Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "party_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Party Type",
+   "link_filters": "[[\"Business Party Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Party Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_identity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Salutation"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Link",
+   "label": "Gender",
+   "options": "Gender"
+  },
+  {
+   "fieldname": "section_break_personal",
+   "fieldtype": "Section Break",
+   "label": "Personal Details"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Image"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "nationality",
+   "fieldtype": "Link",
+   "label": "Nationality",
+   "options": "Country"
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Link",
+   "label": "Marital Status",
+   "link_filters": "[[\"Business Marital Status\", \"is_active\", \"=\", 1]]",
+   "options": "Business Marital Status"
+  },
+  {
+   "fieldname": "column_break_personal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Link",
+   "label": "Blood Group",
+   "link_filters": "[[\"Business Blood Group\", \"is_active\", \"=\", 1]]",
+   "options": "Business Blood Group"
+  },
+  {
+   "fieldname": "emergency_contact_name",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Name"
+  },
+  {
+   "fieldname": "emergency_contact_number",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "section_break_government_ids",
+   "fieldtype": "Section Break",
+   "label": "Government IDs"
+  },
+  {
+   "fieldname": "government_ids",
+   "fieldtype": "Table",
+   "label": "Government IDs",
+   "options": "Business Party Government ID"
+  },
+  {
+   "fieldname": "section_break_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "contacts",
+   "fieldtype": "Table",
+   "label": "Contact Details",
+   "options": "Business Party Contact"
+  },
+  {
+   "fieldname": "section_break_address",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "addresses",
+   "fieldtype": "Table",
+   "label": "Addresses",
+   "options": "Business Party Address"
+  },
+  {
+   "fieldname": "section_break_status",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "link_filters": "[[\"Business Status\", \"is_active\", \"=\", 1]]",
+   "options": "Business Status"
+  },
+  {
+   "fieldname": "column_break_status_kyc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "kyc_status",
+   "fieldtype": "Link",
+   "label": "KYC / Verification Status",
+   "link_filters": "[[\"Business KYC Status\", \"is_active\", \"=\", 1]]",
+   "options": "Business KYC Status"
+  },
+  {
+   "depends_on": "eval:doc.party_type==\"Customer\"",
+   "fieldname": "customer_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "customer_group",
+   "fieldtype": "Link",
+   "label": "Customer Group",
+   "link_filters": "[[\"Business Customer Group\", \"is_active\", \"=\", 1]]",
+   "options": "Business Customer Group"
+  },
+  {
+   "fieldname": "customer_category",
+   "fieldtype": "Link",
+   "label": "Customer Category",
+   "link_filters": "[[\"Business Customer Category\", \"is_active\", \"=\", 1]]",
+   "options": "Business Customer Category"
+  },
+  {
+   "fieldname": "customer_type",
+   "fieldtype": "Link",
+   "label": "Customer Type",
+   "link_filters": "[[\"Business Entity Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Entity Type"
+  },
+  {
+   "fieldname": "industry",
+   "fieldtype": "Data",
+   "label": "Industry"
+  },
+  {
+   "fieldname": "customer_website",
+   "fieldtype": "Data",
+   "label": "Website"
+  },
+  {
+   "fieldname": "column_break_customer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "credit_limit",
+   "fieldtype": "Currency",
+   "label": "Credit Limit"
+  },
+  {
+   "fieldname": "customer_pan",
+   "fieldtype": "Data",
+   "label": "PAN Number"
+  },
+  {
+   "fieldname": "credit_days",
+   "fieldtype": "Int",
+   "label": "Credit Period (Days)"
+  },
+  {
+   "fieldname": "customer_payment_mode",
+   "fieldtype": "Link",
+   "label": "Preferred Payment Mode",
+   "link_filters": "[[\"Business Payment Mode\", \"is_active\", \"=\", 1]]",
+   "options": "Business Payment Mode"
+  },
+  {
+   "fieldname": "section_break_customer_gst",
+   "fieldtype": "Section Break",
+   "label": "GST Registrations"
+  },
+  {
+   "fieldname": "customer_gst_registrations",
+   "fieldtype": "Table",
+   "label": "GST Registrations",
+   "options": "Business Party GST Registration"
+  },
+  {
+   "fieldname": "section_break_customer_bank",
+   "fieldtype": "Section Break",
+   "label": "Bank Accounts (for Refunds)"
+  },
+  {
+   "fieldname": "customer_bank_accounts",
+   "fieldtype": "Table",
+   "label": "Bank Accounts",
+   "options": "Business Party Bank Account"
+  },
+  {
+   "depends_on": "eval:doc.party_type==\"Vendor\"",
+   "fieldname": "vendor_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vendor Details"
+  },
+  {
+   "fieldname": "vendor_group",
+   "fieldtype": "Link",
+   "label": "Vendor Group",
+   "link_filters": "[[\"Business Vendor Group\", \"is_active\", \"=\", 1]]",
+   "options": "Business Vendor Group"
+  },
+  {
+   "fieldname": "vendor_category",
+   "fieldtype": "Link",
+   "label": "Vendor Category",
+   "link_filters": "[[\"Business Vendor Category\", \"is_active\", \"=\", 1]]",
+   "options": "Business Vendor Category"
+  },
+  {
+   "fieldname": "supplier_type",
+   "fieldtype": "Link",
+   "label": "Supplier Type",
+   "link_filters": "[[\"Business Entity Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Entity Type"
+  },
+  {
+   "fieldname": "column_break_vendor",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vendor_website",
+   "fieldtype": "Data",
+   "label": "Website"
+  },
+  {
+   "fieldname": "vendor_pan",
+   "fieldtype": "Data",
+   "label": "PAN Number"
+  },
+  {
+   "fieldname": "section_break_vendor_gst",
+   "fieldtype": "Section Break",
+   "label": "GST Registrations"
+  },
+  {
+   "fieldname": "vendor_gst_registrations",
+   "fieldtype": "Table",
+   "label": "GST Registrations",
+   "options": "Business Party GST Registration"
+  },
+  {
+   "fieldname": "section_break_vendor_bank",
+   "fieldtype": "Section Break",
+   "label": "Bank Accounts"
+  },
+  {
+   "fieldname": "vendor_bank_accounts",
+   "fieldtype": "Table",
+   "label": "Bank Accounts",
+   "options": "Business Party Bank Account"
+  },
+  {
+   "depends_on": "eval:doc.party_type==\"Employee\"",
+   "fieldname": "employee_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "link_filters": "[[\"Business Department\", \"is_active\", \"=\", 1]]",
+   "options": "Business Department"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "link_filters": "[[\"Business Designation\", \"is_active\", \"=\", 1]]",
+   "options": "Business Designation"
+  },
+  {
+   "fieldname": "employment_type",
+   "fieldtype": "Link",
+   "label": "Employment Type",
+   "link_filters": "[[\"Business Employment Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Employment Type"
+  },
+  {
+   "fieldname": "reporting_manager",
+   "fieldtype": "Link",
+   "label": "Reporting Manager",
+   "options": "Business Party"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Data",
+   "label": "Employee Code"
+  },
+  {
+   "fieldname": "highest_qualification",
+   "fieldtype": "Link",
+   "label": "Highest Qualification",
+   "link_filters": "[[\"Business Qualification\", \"is_active\", \"=\", 1]]",
+   "options": "Business Qualification"
+  },
+  {
+   "fieldname": "work_location",
+   "fieldtype": "Data",
+   "label": "Work Location"
+  },
+  {
+   "fieldname": "column_break_employee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining"
+  },
+  {
+   "fieldname": "employee_pan",
+   "fieldtype": "Data",
+   "label": "PAN Number"
+  },
+  {
+   "fieldname": "ctc",
+   "fieldtype": "Currency",
+   "label": "CTC (Annual)"
+  },
+  {
+   "fieldname": "uan_number",
+   "fieldtype": "Data",
+   "label": "UAN Number"
+  },
+  {
+   "fieldname": "pf_number",
+   "fieldtype": "Data",
+   "label": "PF Number"
+  },
+  {
+   "fieldname": "esi_number",
+   "fieldtype": "Data",
+   "label": "ESI Number"
+  },
+  {
+   "fieldname": "shift_timing",
+   "fieldtype": "Link",
+   "label": "Shift Timing",
+   "link_filters": "[[\"Business Shift Type\", \"is_active\", \"=\", 1]]",
+   "options": "Business Shift Type"
+  },
+  {
+   "fieldname": "section_break_employee_bank",
+   "fieldtype": "Section Break",
+   "label": "Bank Accounts"
+  },
+  {
+   "fieldname": "employee_bank_accounts",
+   "fieldtype": "Table",
+   "label": "Bank Accounts",
+   "options": "Business Party Bank Account"
+  },
+  {
+   "depends_on": "eval:doc.party_type==\"Student\"",
+   "fieldname": "student_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Student Details"
+  },
+  {
+   "fieldname": "admission_number",
+   "fieldtype": "Data",
+   "label": "Admission Number"
+  },
+  {
+   "fieldname": "academic_year",
+   "fieldtype": "Link",
+   "label": "Academic Year",
+   "link_filters": "[[\"Business Academic Year\", \"is_active\", \"=\", 1]]",
+   "options": "Business Academic Year"
+  },
+  {
+   "fieldname": "class_grade",
+   "fieldtype": "Link",
+   "label": "Class / Grade",
+   "link_filters": "[[\"Business Class\", \"is_active\", \"=\", 1]]",
+   "options": "Business Class"
+  },
+  {
+   "fieldname": "class_section",
+   "fieldtype": "Link",
+   "label": "Section",
+   "link_filters": "[[\"Business Section\", \"is_active\", \"=\", 1]]",
+   "options": "Business Section"
+  },
+  {
+   "fieldname": "roll_number",
+   "fieldtype": "Data",
+   "label": "Roll Number"
+  },
+  {
+   "fieldname": "column_break_student",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_of_admission",
+   "fieldtype": "Date",
+   "label": "Date of Admission"
+  },
+  {
+   "default": "0",
+   "fieldname": "transport_required",
+   "fieldtype": "Check",
+   "label": "Transport Required"
+  },
+  {
+   "default": "0",
+   "fieldname": "hostel_required",
+   "fieldtype": "Check",
+   "label": "Hostel Required"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_fee_concession",
+   "fieldtype": "Check",
+   "label": "Fee Concession / Scholarship"
+  },
+  {
+   "depends_on": "eval:doc.has_fee_concession",
+   "fieldname": "concession_percentage",
+   "fieldtype": "Percent",
+   "label": "Concession Percentage"
+  },
+  {
+   "fieldname": "medical_conditions",
+   "fieldtype": "Small Text",
+   "label": "Medical Conditions / Allergies"
+  },
+  {
+   "fieldname": "section_break_student_guardians",
+   "fieldtype": "Section Break",
+   "label": "Parents / Guardians"
+  },
+  {
+   "fieldname": "guardians",
+   "fieldtype": "Table",
+   "label": "Parents / Guardians",
+   "options": "Business Party Student Guardian"
+  },
+  {
+   "fieldname": "section_break_student_school_history",
+   "fieldtype": "Section Break",
+   "label": "School History"
+  },
+  {
+   "fieldname": "school_history",
+   "fieldtype": "Table",
+   "label": "Previous School History",
+   "options": "Business Party School History"
+  },
+  {
+   "depends_on": "eval:doc.party_type==\"Parent\"",
+   "fieldname": "parent_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Parent Details"
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "annual_income",
+   "fieldtype": "Currency",
+   "label": "Annual Income"
+  },
+  {
+   "fieldname": "qualification",
+   "fieldtype": "Link",
+   "label": "Qualification",
+   "link_filters": "[[\"Business Qualification\", \"is_active\", \"=\", 1]]",
+   "options": "Business Qualification"
+  },
+  {
+   "fieldname": "column_break_parent_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "workplace",
+   "fieldtype": "Data",
+   "label": "Workplace"
+  },
+  {
+   "fieldname": "alternate_contact_number",
+   "fieldtype": "Data",
+   "label": "Alternate Contact Number",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "communication_preference",
+   "fieldtype": "Link",
+   "label": "Communication Preference",
+   "link_filters": "[[\"Business Communication Preference\", \"is_active\", \"=\", 1]]",
+   "options": "Business Communication Preference"
+  },
+  {
+   "fieldname": "section_break_parent_students",
+   "fieldtype": "Section Break",
+   "label": "Linked Students"
+  },
+  {
+   "fieldname": "linked_students",
+   "fieldtype": "Table",
+   "label": "Linked Students",
+   "options": "Business Party Linked Student"
+  },
+  {
+   "fieldname": "documents_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "documents",
+   "fieldtype": "Table",
+   "label": "Attached Documents",
+   "options": "Business Party Document"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "image",
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-29 03:11:09.649148",
+ "modified_by": "Administrator",
+ "module": "Business App",
+ "name": "Business Party",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "party_name",
+ "track_changes": 1
+}
